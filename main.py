@@ -28,7 +28,7 @@ def index():
         email = request.form.get('email')
         text = request.form.get('text')
         
-        \
+        
         if email and text:
             conn = sqlite3.connect(DB_PATH)
             c = conn.cursor()
